@@ -15,14 +15,14 @@
     "@inertiajs/vue3": "^3.8.0",
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/vite": "^4.3.3",
-    "@vitejs/plugin-vue": "^6.0",
-    "@vueuse/core": "^15.0",
-    "axios": "^1.20.0",
+    "@vitejs/plugin-vue": "^6.1",
+    "@vueuse/core": "^15.1",
+    "axios": "^1.22.0",
     "cross-env": "^10.1",
     "dayjs": "^1.11.23",
-    "eslint": "^10.14.0",
-    "eslint-plugin-vue": "^10.12.1",
-    "globals": "^17.14.0",
+    "eslint": "^10.16.0",
+    "eslint-plugin-vue": "^10.13.0",
+    "globals": "^17.15.0",
     "just-clone": "^6.2.0",
     "just-is-empty": "^3.4.1",
     "just-omit": "^2.2.0",
@@ -36,14 +36,14 @@
     "laravel-vue-i18n": "^2.9.0",
     "nanoid": "^6.0.2",
     "nprogress": "^0.2.0",
-    "postcss": "^8.5.29",
+    "postcss": "^8.5.34",
     "pusher-js": "^8.6.0",
     "qs": "^6.16.0",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.3.3",
-    "vue": "^3.5.43"
+    "vite": "^8.4.1",
+    "vue": "^3.5.47"
   },
   "dependencies": {
-    "playwright": "^1.63.0"
+    "playwright": "^1.65.2"
   }
 }
